@@ -8,9 +8,9 @@
 
 | 服務 | 用途 |
 |---|---|
-| [南聖服務網](https://service.tnhc.org.tw/) | 門訓選課、會友資料、班級出席與繳費紀錄 |
+| [門訓系統](https://service.tnhc.org.tw/) | 門訓選課、會友資料、班級出席與繳費紀錄 |
 | [教室借用系統](https://service.tnhc.org.tw/class/) | 申請與管理教室借用 |
-| [學期工作台](https://service.tnhc.org.tw/v2/) | 查閱學期統計與行政報表 |
+| [QuizDock](https://quizdock.091299.xyz/) | 主持即時測驗、輸入遊戲代碼加入作答 |
 
 ## 教室借用與門訓共用登入
 
