@@ -27,7 +27,7 @@
 
 ## 技術與維運
 
-門訓系統以 TypeScript、Node.js 和 Hono 開發，學期工作台使用 Rust。資料服務使用 PostgreSQL 和 Redis。
+門訓系統以 TypeScript、Node.js 和 Hono 開發，教室借用系統使用 Rust 與 Axum 框架開發，學期工作台也使用 Rust。資料服務使用 PostgreSQL 和 Redis。
 
 小組負責 Google Cloud 上的服務部署與監控，使用 Linux、Nginx 和 Docker，也維護教會的 UniFi 網路、QNAP 儲存設備與資料備份。
 
@@ -43,7 +43,7 @@
 | 2026-10-06 | 前台 | PHP 處理會友中心與選課 | 會友中心、課程查詢與選課車切換至 TypeScript（`disciple-ts`） |
 | 2026-10-06 | 後台 | PHP 處理主要管理頁面 | 後台主要功能切換至 TypeScript（`disciple-ts`），剩餘入口逐項移植或停用 |
 | 2026-11-27 | 業務資料表結構 | 在 `disciple/migrations/` 維護 | 改在 `disciple-ts/migrations/` 統一維護，沿用原有 PostgreSQL 資料庫 |
-| 2026-12-18 | 教室借用 v1.0.0 | 用 Google 表單與試算表登記 | 線上查詢空檔、登記與變更借用，並以門訓帳號管理個人紀錄 |
+| 2026-12-18 | 教室借用 v1.0.0 | 用 Google 表單與試算表登記 | 使用 Rust 與 Axum 開發，支援線上查詢空檔、登記與變更借用，並以門訓帳號管理個人紀錄 |
 
 **PHP 退場仍在進行中。** 門訓主要功能已由繼承站處理，舊 PHP 服務尚未完成退場驗收。
 
