@@ -25,6 +25,12 @@
 3. 確認系統帶入的姓名、電話與單位，再送出登記。部分教室限小組長以上借用，申請可能需要同工核實。
 4. 到[我的借用](https://service.tnhc.org.tw/class/mine)查看紀錄。登記期間內可變更或取消借用。
 
+## QuizDock 互動測驗
+
+同工可以用 [QuizDock](https://github.com/quizdock/quizdock) 製作題目，在課程或小組聚會中主持即時測驗。參加者用手機輸入主持人提供的遊戲代碼（PIN），就能加入測驗並作答。
+
+技術小組負責架設與維護 QuizDock，使用 Docker Compose 部署服務，並由 Keycloak 管理登入。
+
 ## 技術與維運
 
 門訓系統以 TypeScript、Node.js 和 Hono 開發，教室借用系統使用 Rust 與 Axum 框架開發，學期工作台也使用 Rust。資料服務使用 PostgreSQL 和 Redis。
