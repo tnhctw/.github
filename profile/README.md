@@ -12,6 +12,19 @@
 | [教室借用系統](https://service.tnhc.org.tw/class/) | 申請與管理教室借用 |
 | [學期工作台](https://service.tnhc.org.tw/v2/) | 查閱學期統計與行政報表 |
 
+## 教室借用與門訓共用登入
+
+[門訓會友中心](https://service.tnhc.org.tw/member.php)和[教室借用](https://service.tnhc.org.tw/class/)共用南聖服務網帳號。已在同一瀏覽器登入門訓的會友，只要登入仍有效，就能直接開啟[我的借用](https://service.tnhc.org.tw/class/mine)，不用另辦帳號。
+
+**[使用門訓帳號登入教室借用](https://service.tnhc.org.tw/class/login)** · 可用門訓帳號與密碼，或已綁定的 Google 帳號。從這個入口登入後會開啟「我的借用」。若從借用表單登入，系統會帶你回到原來的表單。
+
+### 如何借用教室與設備
+
+1. 開啟[教室借用總表](https://service.tnhc.org.tw/class/)，查看週五至週日的空檔。每格為 30 分鐘。
+2. 在開放登記期間選擇教室、時段和所需設備。首次借用或須知更新後，請先閱讀並同意借用須知。
+3. 確認系統帶入的姓名、電話與單位，再送出登記。部分教室限小組長以上借用，申請可能需要同工核實。
+4. 到[我的借用](https://service.tnhc.org.tw/class/mine)查看紀錄。登記期間內可變更或取消借用。
+
 ## 技術與維運
 
 門訓系統以 TypeScript、Node.js 和 Hono 開發，學期工作台使用 Rust。資料服務使用 PostgreSQL 和 Redis。
@@ -30,6 +43,7 @@
 | 2026-10-06 | 前台 | PHP 處理會友中心與選課 | 繼承站接手會友中心、課程查詢與選課車 |
 | 2026-10-06 | 後台 | PHP 處理主要管理頁面 | 繼承站接手後台主要功能，剩餘入口逐項移植或停用 |
 | 2026-11-27 | 業務資料表結構 | 在 `disciple/migrations/` 維護 | 改在 `disciple-ts/migrations/` 統一維護，沿用原有 PostgreSQL 資料庫 |
+| 2026-12-18 | 教室借用 v1.0.0 | 用 Google 表單與試算表登記 | 線上查詢空檔、登記與變更借用，並以門訓帳號管理個人紀錄 |
 
 **PHP 退場仍在進行中。** 門訓主要功能已由繼承站處理，舊 PHP 服務尚未完成退場驗收。
 
